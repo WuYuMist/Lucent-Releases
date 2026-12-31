@@ -2,14 +2,22 @@
 
 [**下载 Windows x64 版**](https://github.com/WuYuMist/Lucent-Releases/releases/latest/download/Lucent-win-x64.zip) · [更新说明](https://github.com/WuYuMist/Lucent-Releases/releases/latest) · [Agent 接入](#用-agent-控制-lucent) · [快速上手](#从安装到第一张图) · [使用指南](GUIDE.md) · [作品画廊](#作品画廊)
 
-![Lucent 工作台，左侧按项目整理作品，右侧查看生成参数和 LoRA](media/workspace.webp)
+[![Lucent 2.0.0.103 工作台，左侧是作品库，中间预览单张作品，底部胶卷可切换同组图片，右侧展示单张参数](media/workspace.webp)](https://github.com/WuYuMist/Lucent-Releases/raw/refs/heads/main/media/Lucent-4K60.mp4)
+
+[**下载 4K · 60 fps 界面演示（29 秒）**](https://github.com/WuYuMist/Lucent-Releases/raw/refs/heads/main/media/Lucent-4K60.mp4)　·　[本次更新](https://github.com/WuYuMist/Lucent-Releases/releases/tag/v2.0.0.103)
+
+## 浏览与整理作品
+
+<p align="center"><img src="media/library.gif" width="25%" alt="收起作品库工具区，指针经过时缩略图依次放大，标题浮现"> <img src="media/compare.gif" width="72%" alt="在分屏视图拖动分隔线，对照赤狐毛发的超分细节"></p>
+
+点左上角的山峰图标收起搜索和项目，给缩略图留出空间。指针靠近时，封面放大并显示作品名。展开工具区，按住 **Ctrl** 多选或 **Shift** 连选，整组拖到目标项目。打开有原图的作品后，点「分屏」拖动分隔线，对照原图与结果。
 
 ## 生成、编辑、扩图与超分
 
-<p><img src="media/pick.gif" width="33%" alt="批量挑图"><img src="media/mask.gif" width="33%" alt="圈选白帆"><img src="media/extend.gif" width="33%" alt="向左右扩图"></p>
+<p><img src="media/pick.gif" width="33%" alt="批量挑图"><img src="media/mask.gif" width="33%" alt="圈选灯塔"><img src="media/extend.gif" width="33%" alt="向左右扩图"></p>
 
 [批量生成](GUIDE.md#挑选作品)　一次生成或编辑 1–16 张，点开总览中的单张，沿胶卷切换并勾选。<br>
-[局部编辑](GUIDE.md#局部编辑与扩图)　圈出要修改的白帆，写下新颜色。复杂轮廓可用套索或画笔细调。<br>
+[局部编辑](GUIDE.md#局部编辑与扩图)　圈出要修改的灯塔，写下新颜色。复杂轮廓可用套索或画笔细调。<br>
 [扩展画幅](GUIDE.md#扩展画幅)　拖动画布边缘或填写边距，青色区域标出需要补画的范围。<br>
 [超分导出](GUIDE.md#超分与导出)　导入图片或文件夹，选择放大倍率和输出格式。
 
@@ -23,7 +31,7 @@
 
 <p><img src="media/poppy.webp" width="33%" alt="起点，深蓝背景的橙色花朵"><img src="media/cosmos.webp" width="33%" alt="同种子变体，浅绿背景的粉色波斯菊"><img src="media/lily.webp" width="33%" alt="更换种子，雾林中的红色彼岸花"></p>
 
-这组作品用的是同一个写实 LoRA，强度保持在 **0.81**。从橙花到波斯菊，Agent 沿用种子 `631262`，改写花型、配色和背景。到了彼岸花，换用种子 `639276`，让细长花丝在雾里舒展开。首页的海边插画则搭配了 **8 个 LoRA**。你只需要决定喜欢哪种感觉。
+这组作品用的是同一个写实 LoRA，强度保持在 **0.81**。从橙花到波斯菊，Agent 沿用种子 `631262`，改写花型、配色和背景。到了彼岸花，换用种子 `639276`，让细长花丝在雾里舒展开。你只需要决定喜欢哪种感觉。
 
 ### 让 Agent 批量执行，也让它看图返修
 
@@ -38,7 +46,7 @@
 <p><img src="media/connect.gif" width="33%" alt="从模型库打开 MCP 配置"><img src="media/models.webp" width="33%" alt="检查本机模型和配套权重"><img src="media/lora.webp" width="33%" alt="按模型与用途选择 LoRA"></p>
 
 1. 在「程序设置 → 模型库」打开 **MCP 配置**，复制配置指令，交给可信的 AI 客户端。
-2. 使用 Codex 时，配置完成后**新建会话**。回到模型库复制 **AI 指令**，粘贴到新会话，再说出你的需求。
+2. 使用 Codex 时，配置完成后**新建会话**，确认能看到 Lucent 工具。日常直接描述需求，也可以复制 **AI 指令** 补充创作偏好。
 3. 可以先让助手检查连接，列出可用模型和 LoRA。确认后，再交给它具体的创作任务。
 
 [接入与权限说明](GUIDE.md#连接-ai-助手) · [批量执行与监修](GUIDE.md#批量执行与监修) · [模型库](GUIDE.md#模型与-lora) · [LoRA 管理](GUIDE.md#调整-lora)
@@ -50,6 +58,8 @@
 [生成图片](GUIDE.md#生成第一张图)　描述主体和光线，选择画幅、张数和种子。<br>
 [超分设置](GUIDE.md#超分与导出)　预览放大后的目标尺寸，调整细节重建强度。<br>
 [个性化](GUIDE.md#工作区与个性化)　调整主题色、玻璃效果、检查器和胶卷尺寸。
+
+演示使用 2.0.0.103 的独立作品库和示例路径，按原生界面动画逐帧录制。片中展示已有作品和操作过程，实际生成耗时取决于模型与设备。
 
 ## 从安装到第一张图
 
