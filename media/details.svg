@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="32" viewBox="0 0 110 32">
+  <rect x=".5" y=".5" width="109" height="31" rx="15.5" fill="#173448" stroke="#5798b8"/>
+  <text x="15" y="21" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="500" font-size="14" fill="#bceaff">详细信息</text>
+  <path d="M80 16h13m-5-5 5 5-5 5" stroke="#83d4ff" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
