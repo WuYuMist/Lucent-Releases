@@ -1,30 +1,55 @@
 # <img src="media/lucent.png" width="34" align="absmiddle" alt=""> Lucent · Windows 本地图像工作台
 
-[**下载 Windows x64 版**](https://github.com/WuYuMist/Lucent-Releases/releases/latest/download/Lucent-win-x64.zip) · [更新说明](https://github.com/WuYuMist/Lucent-Releases/releases/latest) · [快速上手](#从安装到第一张图) · [使用指南](GUIDE.md) · [作品画廊](#作品画廊)
+[**下载 Windows x64 版**](https://github.com/WuYuMist/Lucent-Releases/releases/latest/download/Lucent-win-x64.zip) · [更新说明](https://github.com/WuYuMist/Lucent-Releases/releases/latest) · [Agent 接入](#用-agent-控制-lucent) · [快速上手](#从安装到第一张图) · [使用指南](GUIDE.md) · [作品画廊](#作品画廊)
 
 ![Lucent 工作台，左侧按项目整理作品，右侧查看生成参数和 LoRA](media/workspace.webp)
 
-## 画布操作
+## 生成、编辑、扩图与超分
 
 <p><img src="media/pick.gif" width="33%" alt="批量挑图"><img src="media/mask.gif" width="33%" alt="圈选白帆"><img src="media/extend.gif" width="33%" alt="向左右扩图"></p>
 
-[批量挑图](GUIDE.md#挑选作品)　一次生成或编辑 1–16 张，点开总览中的单张，沿胶卷切换并勾选。<br>
+[批量生成](GUIDE.md#挑选作品)　一次生成或编辑 1–16 张，点开总览中的单张，沿胶卷切换并勾选。<br>
 [局部编辑](GUIDE.md#局部编辑与扩图)　圈出要修改的白帆，写下新颜色。复杂轮廓可用套索或画笔细调。<br>
-[扩展画幅](GUIDE.md#扩展画幅)　拖动画布边缘或填写边距，青色区域标出需要补画的范围。
+[扩展画幅](GUIDE.md#扩展画幅)　拖动画布边缘或填写边距，青色区域标出需要补画的范围。<br>
+[超分导出](GUIDE.md#超分与导出)　导入图片或文件夹，选择放大倍率和输出格式。
+
+## 用 Agent 控制 Lucent
+
+**说清楚想要什么就能开工。** 接入支持 MCP 的 AI 助手后，你不用自己写模型提示词、挑 LoRA 或逐张改参数。Agent 可以读取本机可用的模型和已有作品，把要求拆成任务，交给 Lucent 在本机执行。
+
+### 从一张花卉小样到一组作品
+
+> 喜欢这张橙色花的逆光。换两种花和背景，保持近景、浅景深，画面干净一点。你看过以后，把最自然的留下。
+
+<p><img src="media/poppy.webp" width="33%" alt="起点，深蓝背景的橙色花朵"><img src="media/cosmos.webp" width="33%" alt="同种子变体，浅绿背景的粉色波斯菊"><img src="media/lily.webp" width="33%" alt="更换种子，雾林中的红色彼岸花"></p>
+
+这组作品用的是同一个写实 LoRA，强度保持在 **0.81**。从橙花到波斯菊，Agent 沿用种子 `631262`，改写花型、配色和背景。到了彼岸花，换用种子 `639276`，让细长花丝在雾里舒展开。首页的海边插画则搭配了 **8 个 LoRA**。你只需要决定喜欢哪种感觉。
+
+### 让 Agent 批量执行，也让它看图返修
+
+- **挑模型、配风格**　告诉它要插画还是照片，或直接指定一张喜欢的作品。它可以读取作品参数，在已安装的模型和 LoRA 中挑选组合，调整强度与触发词。
+- **批量跑多步任务**　生成多组候选、挑图、局部修改、扩成横幅、超分导出，可以放在同一次委托里。已确定的步骤按顺序执行，前一步的成图直接交给下一步。
+- **自主监修**　能看图的 Agent 获准读取成图后，可以检查主体是否清楚、边缘有没有瑕疵、系列风格是否一致。让它只重做不合格的图，并提前约定重试次数和需要你拍板的步骤。
+
+> **试试这样交代**　给我做三款旅行横幅，每款先出两张，右侧留白放标题。你自己看图筛选，每款最多重做一次。先给我看三张小样，我选定后再放大两倍。
+
+### 接入自己的 AI 助手
+
+<p><img src="media/connect.gif" width="33%" alt="从模型库打开 MCP 配置"><img src="media/models.webp" width="33%" alt="检查本机模型和配套权重"><img src="media/lora.webp" width="33%" alt="按模型与用途选择 LoRA"></p>
+
+1. 在「程序设置 → 模型库」打开 **MCP 配置**，复制配置指令，交给可信的 AI 客户端。
+2. 使用 Codex 时，配置完成后**新建会话**。回到模型库复制 **AI 指令**，粘贴到新会话，再说出你的需求。
+3. 可以先让助手检查连接，列出可用模型和 LoRA。确认后，再交给它具体的创作任务。
+
+[接入与权限说明](GUIDE.md#连接-ai-助手) · [批量执行与监修](GUIDE.md#批量执行与监修) · [模型库](GUIDE.md#模型与-lora) · [LoRA 管理](GUIDE.md#调整-lora)
 
 ## 功能面板
 
 <p><img src="media/generate.webp" width="33%" alt="文生图参数"><img src="media/scale.webp" width="33%" alt="超分设置"><img src="media/personalize.gif" width="33%" alt="个性化设置"></p>
 
 [生成图片](GUIDE.md#生成第一张图)　描述主体和光线，选择画幅、张数和种子。<br>
-[超分导出](GUIDE.md#超分与导出)　导入图片或文件夹，选择放大倍率和输出格式。<br>
+[超分设置](GUIDE.md#超分与导出)　预览放大后的目标尺寸，调整细节重建强度。<br>
 [个性化](GUIDE.md#工作区与个性化)　调整主题色、玻璃效果、检查器和胶卷尺寸。
-
-<p><img src="media/models.webp" width="33%" alt="下载模型和配套权重"><img src="media/lora.webp" width="33%" alt="按模型与模式配置 LoRA"><img src="media/agent.webp" width="33%" alt="连接 AI 助手"></p>
-
-[模型库](GUIDE.md#模型与-lora)　选择权重版本，自动准备文本编码器和 VAE。<br>
-[LoRA](GUIDE.md#调整-lora)　按模型和创作模式分别设置强度与触发词。<br>
-[AI 助手](GUIDE.md#连接-ai-助手)　通过 MCP 查询可用模型、提交任务并跟踪进度。
 
 ## 从安装到第一张图
 
