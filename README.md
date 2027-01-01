@@ -2,9 +2,7 @@
 
 [**下载 Windows x64 版**](https://github.com/WuYuMist/Lucent-Releases/releases/latest/download/Lucent-win-x64.zip) · [更新说明](https://github.com/WuYuMist/Lucent-Releases/releases/latest) · [Agent 接入](#用-agent-控制-lucent) · [快速上手](#从安装到第一张图) · [使用指南](GUIDE.md) · [作品画廊](#作品画廊)
 
-[![Lucent 2.0.0.103 工作台，左侧是作品库，中间预览单张作品，底部胶卷可切换同组图片，右侧展示单张参数](media/workspace.webp)](https://github.com/WuYuMist/Lucent-Releases/raw/refs/heads/main/media/Lucent-4K60.mp4)
-
-[**下载 4K · 60 fps 界面演示（29 秒）**](https://github.com/WuYuMist/Lucent-Releases/raw/refs/heads/main/media/Lucent-4K60.mp4)　·　[本次更新](https://github.com/WuYuMist/Lucent-Releases/releases/tag/v2.0.0.103)
+![Lucent 工作台，左侧是作品库，中间预览单张作品，底部胶卷可切换同组图片，右侧展示单张参数](media/workspace.gif)
 
 ## 浏览与整理作品
 
@@ -43,7 +41,7 @@
 
 ### 接入自己的 AI 助手
 
-<p><img src="media/connect.gif" width="33%" alt="从模型库打开 MCP 配置"><img src="media/models.webp" width="33%" alt="检查本机模型和配套权重"><img src="media/lora.webp" width="33%" alt="按模型与用途选择 LoRA"></p>
+<p><img src="media/connect.gif" width="33%" alt="从模型库打开 MCP 配置"><img src="media/models.gif" width="33%" alt="检查本机模型和配套权重"><img src="media/lora.gif" width="33%" alt="按模型与用途选择 LoRA"></p>
 
 1. 在「程序设置 → 模型库」打开 **MCP 配置**，复制配置指令，交给可信的 AI 客户端。
 2. 使用 Codex 时，配置完成后**新建会话**，确认能看到 Lucent 工具。日常直接描述需求，也可以复制 **AI 指令** 补充创作偏好。
@@ -53,13 +51,13 @@
 
 ## 功能面板
 
-<p><img src="media/generate.webp" width="33%" alt="文生图参数"><img src="media/scale.webp" width="33%" alt="超分设置"><img src="media/personalize.gif" width="33%" alt="个性化设置"></p>
+<p><img src="media/generate.gif" width="33%" alt="文生图参数"><img src="media/scale.gif" width="33%" alt="超分设置"><img src="media/personalize.gif" width="33%" alt="个性化设置"></p>
 
 [生成图片](GUIDE.md#生成第一张图)　描述主体和光线，选择画幅、张数和种子。<br>
 [超分设置](GUIDE.md#超分与导出)　预览放大后的目标尺寸，调整细节重建强度。<br>
 [个性化](GUIDE.md#工作区与个性化)　调整主题色、玻璃效果、检查器和胶卷尺寸。
 
-演示使用 2.0.0.103 的独立作品库和示例路径，按原生界面动画逐帧录制。片中展示已有作品和操作过程，实际生成耗时取决于模型与设备。
+演示使用独立作品库和示例路径，按原生界面动画逐帧录制。片中展示已有作品和操作过程，实际生成耗时取决于模型与设备。
 
 ## 从安装到第一张图
 
@@ -106,3 +104,5 @@
 ![湖畔清晨 · 远山、村落和岸边的小船](media/lake.webp)
 
 <p align="center"><a href="https://github.com/WuYuMist/Lucent-Releases/releases/latest/download/Lucent-win-x64.zip"><strong>下载 Lucent</strong></a>　 · 　<a href="GUIDE.md#模型与-lora">导入模型与 LoRA</a>　 · 　<a href="GUIDE.md#安装与更新排障">更新与修复</a></p>
+
+<!-- Lucent GIF baseline: v2.0.0.110 -->
