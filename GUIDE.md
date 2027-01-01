@@ -2,8 +2,6 @@
 
 # Lucent 图解指南
 
-[下载 4K 演示视频](https://github.com/WuYuMist/Lucent-Releases/raw/refs/heads/main/media/Lucent-4K60.mp4)　00:01 作品库 · 00:05 批量挑图 · 00:10 局部编辑 · 00:13 扩图 · 00:15 超分 · 00:18 分屏 · 00:21 个性化 · 00:24 模型库与 MCP
-
 [模型与 LoRA](#模型与-lora)　·　[挑选作品](#挑选作品)　·　[局部编辑与扩图](#局部编辑与扩图)　·　[超分](#超分与导出)　·　[个性化](#工作区与个性化)　·　[MCP](#连接-ai-助手)　·　[排障](#安装与更新排障)
 
 ## 模型与 LoRA
@@ -48,15 +46,15 @@
 切到「扩图」，拖动画布四边或直接填写边距。着色区域表示待补画的范围。描述要延伸的背景、光线和方向，再开始处理。
 
 <p align="center">
-  <img src="media/selection.webp" width="49%" alt="椭圆选区覆盖灯塔">
-  <img src="media/expand.webp" width="49%" alt="左右两侧为待扩展的画面">
+  <img src="media/selection.gif" width="49%" alt="椭圆选区覆盖灯塔">
+  <img src="media/expand.gif" width="49%" alt="左右两侧为待扩展的画面">
 </p>
 
 ## 超分与导出
 
 选择「超分」，添加图片或文件夹，选择放大倍率与输出格式。确认预计输出尺寸后再开始。完成后可点「定位文件」，或在「作品信息」核对原始分辨率、输出分辨率和格式。
 
-![Kandinsky ImageSR 的四倍超分设置](media/upscale.webp)
+![Kandinsky ImageSR 的四倍超分设置](media/upscale.gif)
 
 ## 工作区与个性化
 
@@ -68,13 +66,13 @@
 
 **给画面留出空间**　拖动作品库右边缘改变宽度。到最窄处再向左拉过中线，松开收起。在「程序设置 → 个性化 → 布局」调整检查器、胶卷和工具栏尺寸。在「功能与显示」找回隐藏的模式和按钮。
 
-![个性化面板及紫色主题预览](media/theme.webp)
+![个性化面板及紫色主题预览](media/theme.gif)
 
 ## 连接 AI 助手
 
 Lucent 通过本机 MCP 接口向 AI 客户端开放创作工具。**首次配置用「MCP 配置」，平时创作用「AI 指令」。**
 
-<p><img src="media/connect.gif" width="33%" alt="在模型库中切换到 MCP 配置"> <img src="media/agent.webp" width="33%" alt="配置指令和 Codex 连接提示"></p>
+<p><img src="media/connect.gif" width="33%" alt="在模型库中切换到 MCP 配置"> <img src="media/agent.gif" width="33%" alt="配置指令和 Codex 连接提示"></p>
 
 1. 在「程序设置 → 模型库 → MCP 配置」复制配置指令，交给支持 MCP 的可信客户端。需要手动配置时可复制配置 JSON。移动便携目录后重新配置路径。
 2. Codex 完成配置后要新建会话。平时可直接描述需求，也可粘贴「AI 指令」。程序升级后，支持工具刷新的客户端会重新获取工具。如果仍看不到新功能，按提示新建会话即可。可以先请它只检查连接、报告可用模型和当前任务，不生成图片。
